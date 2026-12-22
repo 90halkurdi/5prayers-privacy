@@ -13,40 +13,42 @@
 </head>
 <body>
 <h1>5 Prayers Widget — Privacy Policy</h1>
-<p class="muted">Last updated: 19 December 2026</p>
+<p class="muted">Last updated: 22 December 2026</p>
 
-<p>5 Prayers Widget ("the app") shows Islamic prayer times, an athan (adhan) alert, a Qibla direction and related information on your Android home screen, lock screen and notification bar. This policy explains what data the app handles and why.</p>
+<p>5 Prayers Widget ("the app") shows Islamic prayer times, an athan (adhan) alert, a Qibla direction and related information on your Android phone or iPhone. This policy explains what data the app handles and why.</p>
 
 <h2>Summary</h2>
 <ul>
-  <li>Prayer times are calculated on your device. The app works fully offline.</li>
-  <li>Your location is used only on your device to calculate prayer times and the Qibla direction. It is never uploaded to us.</li>
-  <li>You can use the whole app without an account, and nothing leaves your device if you do.</li>
+  <li>Prayer times are calculated on your device and work offline. The weather, city search, finding mosques, playing or downloading recitations and signing in need the internet.</li>
+  <li>Your location is used on your device to calculate prayer times and the Qibla direction, and it is never sent to us. Some features send it to other services: the weather, looking up the name of your city, and finding mosques near you. See <a href="#location">Location</a>.</li>
+  <li>You can use the whole app without an account. Without one, your prayer log stays on your device; the requests described under <a href="#location">Location</a> and <a href="#other-services">Other internet services</a>, and the <a href="#usage">usage statistics</a>, are still sent.</li>
   <li>If you choose to sign in, your name, your email address and your prayer log are stored in our Firebase project so that they follow you to a new phone. You can delete them at any time — see <a href="#delete">Deleting your account and your data</a>.</li>
   <li>The app shows no ads and does not read your advertising ID. It counts how the app is used (for example, that it was opened) with Google Analytics for Firebase, without your name, email, location or prayer log; on Android this also tells our own Google Ads whether an install from an ad was opened - see <a href="#usage">Usage statistics</a>.</li>
 </ul>
 
 <h2>Accounts (optional)</h2>
-<p>The app can be used without signing in. Choose "Continue as guest", or simply never open the Profile tab, and no account is created and nothing is uploaded.</p>
+<p>The app can be used without signing in. Choose "Continue as guest", or simply never open the Profile tab, and no account is created and your prayer log is not uploaded.</p>
 
-<p>If you do sign in, you may do so with your Google account or with an email address and a password. Signing in exists for one reason: so that your prayer log survives a lost or replaced phone.</p>
+<p>If you do sign in, you may do so with your Google account, with an email address and a password or, on iPhone, with Apple. Signing in exists for one reason: so that your prayer log survives a lost or replaced phone.</p>
 
 <p><strong>What we store while you are signed in.</strong> One record per account, holding:</p>
 <ul>
-  <li>your display name;</li>
+  <li>your display name (if you sign in with email and give no name, the part of your email address before the @);</li>
   <li>which of the five daily prayers you have marked as prayed, by date;</li>
-  <li>the Quran pages and dhikr counts you have logged, by date.</li>
-  <li>if the Minimal style is free for you, a single yes/no mark saying so, so that it stays free after you reinstall the app or move to a new phone.</li>
+  <li>the Quran pages and dhikr counts you have logged, by date;</li>
+  <li>your Qada counts, if you use them: how many prayers and fasts you have left to make up, and how many you made up, by date (not the fasts that excused Ramadan days add, see below);</li>
+  <li>from version 1.7.4 on Android and 1.3.0 on iPhone: the days of Ramadan you mark as fasted, and the days on which you did your Ramadan Plan goal;</li>
+  <li>from version 1.7.6 on Android: if the Minimal style is free for you, a single yes/no mark saying so, so that it stays free after you reinstall the app or move to a new phone.</li>
 </ul>
-<p>Your email address, and where you signed in with Google your Google account identifier, are held by Firebase Authentication so that you can sign in again. We never receive your Google password. Email passwords are handled by Firebase and we never see them.</p>
+<p>Your email address, and where you signed in with Google or Apple your account identifier there, are held by Firebase Authentication so that you can sign in again. We never receive your Google or Apple password. Email passwords are handled by Firebase and we never see them.</p>
 
-<p><strong>What is never stored with your account:</strong> your location or city, your prayer times, your settings, your widget appearance, your purchases, or your contacts. Those stay on your device whether you are signed in or not.</p>
+<p><strong>What is never stored with your account:</strong> your location or city, your prayer times, your settings, your widget appearance, your purchases, or your contacts. They are never part of your account record. Days you mark as excused are not part of it either; from version 1.7.4 on Android and 1.3.0 on iPhone, this also covers the Ramadan days you mark as excused and the fasts they add to your Qada. They are kept on your phone only, so signing in on a new phone does not bring them back. Your phone's own backup may include them.</p>
 
 <p><strong>Who can see it.</strong> Only you. The database rules permit each account to read and write its own record and nothing else. No other user of the app can reach it. We do not sell it, share it or publish it.</p>
 
 <p><strong>Where it is kept.</strong> In a Google Firebase project operated by us, in Google's Dammam region in Saudi Arabia. Google acts as our processor; see <a href="https://firebase.google.com/support/privacy">Firebase's privacy information</a>.</p>
 
-<p><strong>How long.</strong> Your record keeps the last thirteen months of your log, and anything older is removed automatically on the next sync. Your own phone keeps its full history regardless, until you uninstall.</p>
+<p><strong>How long.</strong> Your record keeps the last thirteen months of your log, and anything older is removed automatically on the next sync. This does not apply to Qada: your Qada totals, and how many you made up on each day, are kept until you delete your account. If you take back a mark or set a count to zero, the entry is stored as "not marked" or zero; it is not removed at once. Your own phone keeps its full history regardless, until you uninstall.</p>
 
 <h2 id="delete">Deleting your account and your data</h2>
 <p>You can delete your account and everything stored with it at any time, and you do not need to ask us.</p>
@@ -56,29 +58,45 @@
   <li>Tap the <strong>Settings</strong> gear next to your name.</li>
   <li>Under <strong>Account</strong>, tap <strong>Delete account</strong>, and confirm.</li>
 </ol>
-<p>This permanently removes the record stored with your account — your name, your prayer marks, your Quran and dhikr counts, and the Minimal mark — and the sign-in account itself, including your email address. It cannot be undone. The log on your own phone is left alone; uninstalling the app removes that.</p>
+<p>This permanently removes the record stored with your account — your name, your prayer marks, your Quran, dhikr and Qada counts, your Ramadan marks and the Minimal mark — and the sign-in account itself, including your email address. It cannot be undone. The log on your own phone is left alone; uninstalling the app removes that.</p>
+<p>If the app asks you to sign in again before deleting, please do so and tap <strong>Delete account</strong> once more: until then your sign-in account still exists. Deleting your account does not remove usage statistics already collected; they are not tied to your account.</p>
 <p><strong>If you have already uninstalled the app</strong>, or you cannot sign in, email <a href="mailto:90halkurdi@gmail.com">90halkurdi@gmail.com</a> from the address you signed in with and ask for your account to be deleted. We will do it and confirm, normally within 30 days.</p>
 <p>Signing out is not the same as deleting. It leaves your record in place, so that signing in again brings your log back.</p>
 
-<h2>Location</h2>
-<p>If you tap "Use my GPS location", the app asks Android for your approximate/precise location, stores the resulting coordinates and city name on your device, and uses them to calculate prayer times and the Qibla bearing. While that option is on, the app checks your location again each time you open it &mdash; never in the background &mdash; and updates the stored place only if you have moved more than about 5&nbsp;km, so your prayer times follow you when you travel. If your phone&rsquo;s time zone changes, the app may show a notification asking you to open it or choose your city; this uses the time zone only, not your location. To show the name of your city, the coordinates are passed to Android's geocoder (provided by Google) to look up the place name. You can instead type a city name; that search is sent to the same geocoder to look up coordinates, and only the city text you typed is transmitted. Your location is never uploaded to our Firebase project, is not part of your account record, and is deleted when you uninstall the app.</p>
+<h2 id="location">Location</h2>
+<p>If you tap "Use my location", the app asks your phone for your location. On Android, from version 1.7.3, it asks only for your approximate location; older versions could also ask for your precise location. A place saved by one of them is exact, and stays in use until you are about 5 km away from it or choose another place. On iPhone it asks for a location accurate to about a kilometre, only while you use the app, and you can turn off Precise Location in the iPhone's settings. It stores the resulting coordinates and city name on your device, and uses them to calculate prayer times and the Qibla bearing. On Android, while that option is on, the app checks your location again each time you open it &mdash; never in the background &mdash; and updates the stored place only if you have moved more than about 5&nbsp;km, so your prayer times follow you when you travel. On iPhone it looks again only when you tap the button, when you open the page of mosques nearby, or when you open the app after the phone's time zone has changed. If your phone&rsquo;s time zone changes, the app may show a notification asking you to open it or choose your city; this uses the time zone only, not your location. You can instead choose a city by name. If you search for a street address or a building instead of a city, that exact point may be saved as your place.</p>
+<p><strong>When your location is sent to other services.</strong> These requests carry the coordinates of the place set in the app, whether it came from your phone or is a city you chose. If that place is exact (see above), it is sent almost exactly: to within about 10 metres for the weather. Search for your city's name if you don't want that. The requests do not carry your name, email or account. As with any internet request, the service also sees your IP address.</p>
+<ul>
+  <li><strong>Names of places.</strong> The coordinates are sent to the phone's own place lookup (Google's on Android, Apple's on iPhone) to find the city's name and time zone. This can also happen without a tap, when the app or a widget shows the name in another language or has to settle a city's time zone. When you search for a city, the text you type is sent to the same service.</li>
+  <li><strong>Weather.</strong> The coordinates are sent to the Norwegian Meteorological Institute (api.met.no). On iPhone they are sent to Apple Weather first, and to the Norwegian Meteorological Institute only when Apple Weather can't answer. This happens about once an hour while a widget that shows the weather is on your home screen, also when the app is closed, and when a page of the app shows a preview of the weather. If you haven't set a place, the app sends its guess from your phone's time zone.</li>
+  <li><strong>Mosques nearby.</strong> On Android, only when you tap the button, the app opens Google Maps or another maps app, or Google Maps in your browser, at your coordinates. On iPhone, when you open the page, the app sends your location to Apple Maps to find mosques and walking times.</li>
+</ul>
+<p> Your location is never sent to our own servers and is not part of your account record. The copy on your phone is deleted when you uninstall the app. The services above handle what they receive under their own privacy policies.</p>
+
+<h2 id="other-services">Other internet services</h2>
+<ul>
+  <li><strong>Recitations.</strong> When you play or download a recitation, the file comes from our storage at Cloudflare. These requests say which file is wanted, nothing about you.</li>
+  <li><strong>Your Google picture.</strong> On Android, from version 1.7.4, if you sign in with Google, the app may download your profile picture from Google to show it. It stays on your phone.</li>
+  <li><strong>Messages about the app.</strong> The app checks our Firebase project for a notice to show to all users. Nothing about you is sent.</li>
+  <li><strong>On iPhone,</strong> the app asks the App Store whether a newer version is out. From version 1.3.0, when it can offer you free Premium days, it also asks our server at Cloudflare to sign the offer; it sends only the names of the plan and the offer.</li>
+</ul>
 
 <h2>No advertising</h2>
 <p>The app shows no ads, in the free version or in Premium. It contains no advertising SDK, does not access your device's advertising ID, and does not track you across other apps or websites.</p>
 
 <h2 id="usage">Usage statistics</h2>
-<p>To learn how many people open the app and come back to it, the app uses Google Analytics for Firebase. It records events such as the app being opened, the screens viewed, how long the app is used and a Premium purchase (the product and its price, never your payment details), together with a random identifier for this installation of the app, the device model, the Android or iOS version, the app version and an approximate location (country or region) worked out by Google from a masked IP address. It never receives your name, your email, your precise location, your prayer times or your prayer log.</p>
-<p>The advertising ID (on iPhone, the IDFA, and the identifier for vendors) is not collected, the app never asks to track you, and there is no ad storage and no ad personalisation. On Android, from version 1.6.2, these usage events may be used by Google Ads to measure our own app ads - for example, whether someone who installed the app from one of our ads opened it - so that the ads reach people who actually use the app. They are not used to build an advertising profile of you or to show you personalised ads. On iPhone no advertising use is switched on. We have also turned off sharing of this data with Google for product improvement, benchmarking and its sales specialists. Google acts as our processor; see <a href="https://firebase.google.com/support/privacy">Firebase's privacy information</a>. The data is kept for the default period of Google Analytics (two months for event-level data) and is used only to understand and improve the app.</p>
+<p>To learn how many people open the app and come back to it, the app uses Google Analytics for Firebase. It records events such as the app being opened, the screens viewed, how long the app is used and a Premium purchase (the product and its price and, on Android from version 1.7.4, the last 8 characters of the Google Play order number, never your payment details). From version 1.7.4 on Android and 1.3.0 on iPhone it also records whether you joined the Ramadan Plan and opened or left it, never which goals you did. These records come together with a random identifier for this installation of the app, the device model, the Android or iOS version, the app version and an approximate location (country or region) worked out by Google from a masked IP address. It never receives your name, your email, the coordinates or city set in the app, or your prayer log. Some events are close to it: when the app asks for a rating, it records what came just before, such as a marked prayer or a finished Khatma. On Android, from version 1.7.4, it records each time an Adhan, an alert or a custom alarm rings and how late it was, so that we can find late alarms. The record names no prayer and no place, but its time shows about when the prayer was. From the same version it also sends technical reports when the app freezes. The statistics also show whether you are in the free trial, have Premium or neither and, on Android from version 1.7.4, your Google Play country when a purchase fails.</p>
+<p>The advertising ID (on iPhone, the IDFA, and the identifier for vendors) is not collected, the app never asks to track you, and there is no ad storage and no ad personalisation. On Android, from version 1.6.2, these usage events may be used by Google Ads to measure our own app ads - for example, whether someone who installed the app from one of our ads opened it - so that the ads reach people who actually use the app. They are not used to build an advertising profile of you or to show you personalised ads. On iPhone no advertising use is switched on. We have also turned off sharing of this data with Google for product improvement, benchmarking and its sales specialists. Google acts as our processor; see <a href="https://firebase.google.com/support/privacy">Firebase's privacy information</a>. The data is kept for the default period of Google Analytics (two months for event-level data) and is used only to understand and improve the app. These statistics start the first time the app is opened, and the app has no switch to turn them off.</p>
 
 <h2>Purchases</h2>
-<p>Premium is available as a monthly or yearly subscription, or as a one-time purchase, all processed by Google Play Billing. We receive only a purchase token confirming Premium; payment details stay with Google. Subscriptions renew automatically until you cancel them in Google Play. Premium belongs to your Google Play account rather than to an app account, and is not part of your stored record.</p>
+<p>Premium is available as a monthly or yearly subscription, or as a one-time purchase, all processed by Google Play on Android and by the App Store on iPhone. The app receives only the store's confirmation of the purchase; payment details stay with Google or Apple. Subscriptions renew automatically until you cancel them in Google Play or in your Apple Account. Premium belongs to your store account rather than to an app account, and is not part of your stored record.</p>
 <p>A seven-day free trial of Premium starts the first time the app runs. It is kept on your device, needs no payment details, and ends on its own; nothing is charged when it ends.</p>
 
 <h2>Notifications</h2>
 <p>With your permission the app posts local notifications (prayer reminders, athan playback control and an optional prayer-times bar). These are generated on the device. On Android, from version 1.7.3, the app can also receive an occasional message from us about the app (for example, that a problem buying Premium has been fixed) through Firebase Cloud Messaging. It is sent to a group of users, such as people whose free trial has ended, never to you by name; joining a group uses a Firebase identifier for this installation of the app, not your name, email or account. You can turn these notifications off in Android settings.</p>
 
 <h2>Data we store on the device</h2>
-<p>Your settings (city and coordinates, calculation method, widget colours and options, premium status), your prayer log, and how many times you have said each dhikr and duaa today are stored in app-private storage on your device and are removed when you uninstall. Android's automatic backup may include them in your Google account backup according to your device settings.</p>
+<p>Your settings (city and coordinates, calculation method, widget colours and options, premium status), your prayer log, and how many times you have said each dhikr and duaa today are stored in app-private storage on your device and are removed when you uninstall. Pictures you save to your gallery stay there. On iPhone, one small mark can remain in the phone's keychain after that, for early users whose Premium is kept. Android's automatic backup may include the app's data in your Google account backup, and an iPhone backup may include it too, according to your device settings.</p>
 
 <h2>Children</h2>
 <p>The app is not directed at children under 13 and does not knowingly collect personal information from them.</p>
